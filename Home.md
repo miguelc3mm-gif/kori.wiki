@@ -1,4 +1,4 @@
 
 ***
 Welcome to the kori wiki!
-(https://good.fabapp.app)
+(view https://good.fabapp.app)
